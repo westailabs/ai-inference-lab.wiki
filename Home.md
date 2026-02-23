@@ -1,15 +1,21 @@
-# AI Inference Lab (GCP Terraform)
+# The Procedural Terraform Study Guide
 
-Welcome to the documentation for the `ai-inference-lab` project. This repository serves as a foundational proof-of-concept for deploying a serverless AI inference API on Google Cloud Platform using Terraform.
+Welcome to the `ai-inference-lab`.
 
-## Project Documentation
+Before you can engineer enterprise systems, you have to understand the plumbing. This repository was our hands-on playground at West AI Labs for deploying a serverless AI inference API on Google Cloud Platform. 
 
-This Wiki contains the architectural and operational documentation generated during the incremental build of this project:
+It's procedural, it's flat, and it's exactly what a "first iteration" looks like when you are rapidly standing up foundational cloud resources (VPC, Cloud Run, Load Balancers, Secret Manager).
 
-- [Architecture Overview](architecture) - The high-level design of the VPC, Cloud Run, Load Balancer, and Secret Manager deployment.
-- [AI Insights & Change Log](AI_INSIGHTS) - The operational history, decisions made, and lessons learned during the build.
-- [GCP Networking Reference](gcp/networking-reference) - Details on the VPC and subnet configurations.
-- [Terraform Interview Tips](terraform/interview-tips) - Core concepts and Q&A covering state management, lifecycle rules, and enterprise patterns.
-- [Troubleshooting Guide](terraform/troubleshooting) - Common Terraform and GCP errors encountered and how to resolve them.
+If you are learning GCP and Terraform, this is where you start. 
 
-*Note: For the enterprise-grade, object-oriented implementation of this architecture, see the [ai-inference-enterprise](https://github.com/westailabs/ai-inference-enterprise) repository.*
+## The Breakdown
+
+This Wiki is the raw operational history and learning resource generated while we built the lab:
+
+- [Architecture Overview](architecture) - How a VPC, Cloud Run service, Load Balancer, and Secret Manager fit together on the board.
+- [AI Insights & Change Log](AI_INSIGHTS) - The operational history, the roadblocks we slammed into, and the lessons learned.
+- [GCP Networking Reference](gcp/networking-reference) - How VPCs and subnets are actually configured under the hood.
+- [Terraform Interview Tips](terraform/interview-tips) - Core concepts like state management and lifecycle rules you need to know cold.
+- [Troubleshooting Guide](terraform/troubleshooting) - Common Terraform/GCP errors and exactly how we resolved them.
+
+*Note: Once you've got your head around the plumbing here, you need to learn how to scale it. Head over to the [ai-inference-enterprise](https://github.com/westailabs/ai-inference-enterprise) repository to see how we refactored this exact architecture into Object-Oriented modules.*
